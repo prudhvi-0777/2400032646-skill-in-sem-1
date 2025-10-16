@@ -1,0 +1,8 @@
+.App { text-align: center; font-family: sans-serif; }
+.card { background: #fff; width: 200px; margin: 20px auto; padding: 10px; 
+        border-radius: 10px; box-shadow: 0 2px 6px gray; cursor: pointer; }
+.popup { position: fixed; top: 0; left: 0; right: 0; bottom: 0; 
+         background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; }
+.popup-box { background: #fff; padding: 20px; border-radius: 10px; width: 250px; text-align: center; }
+button { background: red; color: #fff; border: none; border-radius: 50%; width: 25px; height: 25px; cursor: pointer; float: right; }
+img { width: 100%; border-radius: 8px; margin-bottom: 10px; }
